@@ -3,76 +3,106 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
 }
 
 body {
-    font-family: "Courier New", Courier, monospace;
-    background-color: #1e1e1e;
-    color: #00ff00; /* Terminal green */
-    line-height: 1.5;
+    background: #0d0d0d;
+    color: #eaeaea;
+    line-height: 1.6;
 }
 
-.container {
-    width: 80%;
-    margin: 0 auto;
-    padding: 20px;
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #111;
+    border-bottom: 1px solid #222;
 }
 
-header {
+.navbar .logo {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.navbar nav a {
+    margin-left: 20px;
+    color: #eaeaea;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar nav a:hover {
+    color: #00d1ff;
+}
+
+/* Hero */
+.hero {
+    padding: 80px 40px;
     text-align: center;
-    padding-bottom: 20px;
+    background: linear-gradient(135deg, #1a1a1a, #000);
 }
 
-h1 {
-    font-size: 2.5em;
-    margin-bottom: 0.5em;
-}
-
-h2 {
-    font-size: 1.8em;
+.hero h1 {
+    font-size: 48px;
     margin-bottom: 10px;
 }
 
-p {
-    font-size: 1.1em;
-    margin-bottom: 1em;
+.hero p {
+    font-size: 20px;
+    color: #bbbbbb;
 }
 
-ul {
-    list-style: none;
-    padding-left: 0;
+/* Posts */
+.posts {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
 }
 
-ul li {
-    margin: 10px 0;
+.posts h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
 }
 
-ul li a {
+.post {
+    background: #111;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #222;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.post:hover {
+    transform: translateY(-5px);
+}
+
+.post h3 a {
+    color: #00d1ff;
     text-decoration: none;
-    color: #00ff00;
-    transition: color 0.2s;
+    font-size: 24px;
 }
 
-ul li a:hover {
-    color: #00cc00;
+.post .meta {
+    font-size: 14px;
+    color: #888;
+    margin: 8px 0;
 }
 
+.post .excerpt {
+    color: #cfcfcf;
+    font-size: 16px;
+}
+
+/* Footer */
 footer {
+    padding: 30px;
     text-align: center;
+    font-size: 14px;
+    background: #111;
     margin-top: 40px;
-    font-size: 0.9em;
-}
-
-.terminal-theme {
-    background-color: #1e1e1e;
-    color: #00ff00;
-}
-
-a,
-a:visited {
-    color: #00ff00;
-}
-
-a:hover {
-    color: #00cc00;
+    border-top: 1px solid #222;
 }

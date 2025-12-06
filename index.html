@@ -3,27 +3,56 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Your Tech Blog</title>
+        <title>My Tech Blog</title>
         <link rel="stylesheet" href="styles.css" />
     </head>
-    <body class="terminal-theme">
-        <div class="container">
-            <header>
-                <h1>Aditya Sri Ram's Blog</h1>
-                <p></p>
-            </header>
+    <body>
+        <!-- Navbar -->
+        <header class="navbar">
+            <div class="logo">My Tech Blog</div>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">Posts</a>
+                <a href="#">About</a>
+            </nav>
+        </header>
 
-            <section id="about">
-                <h2>About Me</h2>
-                <p>
-                    Trying to understand AI, and will be writing here about how
-                    it goes
+        <!-- Hero section -->
+        <section class="hero">
+            <h1>Welcome to My Technical Blog</h1>
+            <p>Sharing deep dives into AI, ML, NLP, System Design, and more.</p>
+        </section>
+
+        <!-- Blog Post List -->
+        <section class="posts">
+            <h2>Latest Posts</h2>
+
+            <article class="post">
+                <h3><a href="#">Understanding Conformer Models in ASR</a></h3>
+                <p class="meta">
+                    Published on Dec 01, 2025 • ASR / Speech Recognition
                 </p>
-            </section>
+                <p class="excerpt">
+                    An in-depth guide into how Conformer + RNNT works for modern
+                    ASR systems.
+                </p>
+            </article>
 
-            <footer>
-                <p>© 2025 Aditya Sri Ram Barnala</p>
-            </footer>
-        </div>
+            <article class="post">
+                <h3>
+                    <a href="#">Building a Real-Time Voice Assistant Offline</a>
+                </h3>
+                <p class="meta">Published on Nov 18, 2025 • LLM / TTS / ASR</p>
+                <p class="excerpt">
+                    How I built an AI assistant with ASR → LLM → TTS pipeline
+                    optimized for CPU.
+                </p>
+            </article>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2025 My Tech Blog | Built with ❤️ & hosted on GitHub Pages</p>
+        </footer>
     </body>
 </html>
